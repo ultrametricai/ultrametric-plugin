@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ultrametric",
-  "version": "0.1.4",
-  "description": "Automate your startup from idea to incorporation, then growth. Start and run company operations, get researched comparisons, navigate complex situations, and sync context to other agents.",
+  "version": "0.1.5",
+  "description": "Help your agents make better startup decisions with step-by-step process guides, researched vendor and product rankings, and a knowledge library. Company context is saved to your Ultrametric workspace as you work, so every agent can pick up where the last one left off.",
   "author": {
     "name": "Ultrametric, Inc.",
     "url": "https://ultrametric.ai"
@@ -15,7 +15,7 @@
       "interface": {
         "displayName": "Ultrametric",
         "shortDescription": "Company setup and context",
-        "longDescription": "Automate your startup from idea to incorporation, then growth. Start and run company operations, get researched comparisons, navigate complex situations, and sync context to other agents.\n\nUltrametric prepares and saves work. External filings and purchases require separate services and your approval.",
+        "longDescription": "Help your agents make better startup decisions with step-by-step process guides, researched vendor and product rankings, and a knowledge library. Company context is saved to your Ultrametric workspace as you work, so every agent can pick up where the last one left off.\n\nUltrametric prepares and saves work. External filings and purchases require separate services and your approval.",
         "developerName": "Ultrametric, Inc.",
         "category": "Productivity",
         "capabilities": [

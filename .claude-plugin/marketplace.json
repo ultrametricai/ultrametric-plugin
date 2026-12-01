@@ -4,12 +4,12 @@
     "name": "Ultrametric, Inc."
   },
   "metadata": {
-    "description": "Automate your startup from idea to incorporation, then growth. Start and run company operations, get researched comparisons, navigate complex situations, and sync context to other agents."
+    "description": "Help your agents make better startup decisions with step-by-step process guides, researched vendor and product rankings, and a knowledge library. Company context is saved to your Ultrametric workspace as you work, so every agent can pick up where the last one left off."
   },
   "plugins": [
     {
       "name": "ultrametric",
-      "description": "Automate your startup from idea to incorporation, then growth. Start and run company operations, get researched comparisons, navigate complex situations, and sync context to other agents.",
+      "description": "Help your agents make better startup decisions with step-by-step process guides, researched vendor and product rankings, and a knowledge library. Company context is saved to your Ultrametric workspace as you work, so every agent can pick up where the last one left off.",
       "source": "./"
     }
   ]
