@@ -1,6 +1,6 @@
 {
   "name": "ultrametric",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Help your agents make better startup decisions with step-by-step process guides, researched vendor and product rankings, and a knowledge library. Company context is saved to your Ultrametric workspace as you work, so every agent can pick up where the last one left off.",
   "author": {
     "name": "Ultrametric, Inc.",
