@@ -2,6 +2,8 @@
 
 Use company process guides and saved company context from your agent. The plugin connects to `https://api.ultrametric.ai/mcp` and includes instructions for discovering processes, preparing sourced drafts, saving progress, and resuming work. It runs no local server and requires no Ultrametric CLI.
 
+The same connection offers cap table tools for the company's dated equity ledger, round and exit models, and equity document drafts. See the [cap table documentation](https://docs.ultrametric.ai/cap-table).
+
 The API checks your account, selected organization, permissions, and process access. The active agent follows the guides with its available tools. Opening a process or saving its reported progress does not execute a filing, purchase, or other external action.
 
 ## Connect
@@ -40,7 +42,7 @@ claude plugin marketplace add .
 claude plugin install ultrametric@ultrametric
 ```
 
-After the package containing this catalog is published to the public repository, users can add it with `claude plugin marketplace add ultrametricai/ultrametric-plugin` and use the same install command. The local catalog does not establish a published marketplace or directory listing.
+To install from the public repository, run `claude plugin marketplace add ultrametricai/ultrametric-plugin`, then the same install command. The catalog does not establish a directory listing.
 
 In Kiro, use **Add Custom Power → Import power from a folder** and select the package root. For other hosts, use their documented local package or marketplace flow.
 
